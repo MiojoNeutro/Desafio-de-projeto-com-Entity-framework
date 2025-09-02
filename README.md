@@ -42,10 +42,12 @@ A solução foi organizada da seguinte forma:
 Para este projeto utilizamos o **SQL Server LocalDB** como exemplo, mas a string de conexão pode ser adaptada conforme necessário.
 
 Exemplo de configuração em `appsettings.json`:
-
+```
 "ConnectionStrings": {
   "ConexaoPadrao": "Server=(localdb)\\MSSQLLocalDB;Database=OrganizadorDB;Trusted_Connection=True;TrustServerCertificate=True;"
 }
+````
+
 💡 Dica: Se quiser usar MySQL, basta trocar o provider no Program.cs e instalar o pacote adequado (ex.: Pomelo.EntityFrameworkCore.MySql).
 
 🔗 Endpoints Disponíveis
