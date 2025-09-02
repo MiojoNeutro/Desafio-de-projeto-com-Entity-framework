@@ -43,7 +43,6 @@ Para este projeto utilizamos o **SQL Server LocalDB** como exemplo, mas a string
 
 Exemplo de configuração em `appsettings.json`:
 
-```json
 "ConnectionStrings": {
   "ConexaoPadrao": "Server=(localdb)\\MSSQLLocalDB;Database=OrganizadorDB;Trusted_Connection=True;TrustServerCertificate=True;"
 }
@@ -65,8 +64,6 @@ DELETE	/Tarefa/{id}	id	N/A
 📄 Modelo de Tarefa (JSON)
 Esse é o schema utilizado para cadastrar ou atualizar tarefas:
 
-json
-Copiar código
 {
   "id": 0,
   "titulo": "Estudar C#",
@@ -77,29 +74,19 @@ Copiar código
 ▶️ Como Executar o Projeto
 Clone este repositório
 
-bash
-Copiar código
-git clone https://github.com/seu-repositorio/trilha-net-api-desafio.git
+git clone https://github.com/MiojoNeutro/Desafio-de-projeto-com-Entity-framework.git
 Acesse a pasta do projeto
 
-bash
-Copiar código
 cd trilha-net-api-desafio
 Instale as dependências
 
-bash
-Copiar código
 dotnet restore
 Crie o banco de dados
 
-bash
-Copiar código
 dotnet ef migrations add CriarTabelaTarefas
 dotnet ef database update
 Rode a aplicação
 
-bash
-Copiar código
 dotnet run
 Acesse o Swagger para testar a API
 👉 https://localhost:5001/swagger
