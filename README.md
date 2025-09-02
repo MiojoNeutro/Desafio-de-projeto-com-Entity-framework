@@ -53,15 +53,15 @@ Exemplo de configuração em `appsettings.json`:
 🔗 Endpoints Disponíveis
 A API expõe os seguintes endpoints (disponíveis via Swagger):
 
-Verbo	Endpoint	Parâmetro	Body
-GET	/Tarefa/{id}	id	N/A
-GET	/Tarefa/ObterTodos	N/A	N/A
-GET	/Tarefa/ObterPorTitulo	titulo	N/A
-GET	/Tarefa/ObterPorData	data	N/A
-GET	/Tarefa/ObterPorStatus	status	N/A
-POST	/Tarefa	N/A	Schema Tarefa
-PUT	/Tarefa/{id}	id	Schema Tarefa
-DELETE	/Tarefa/{id}	id	N/A
+- **Verbo	Endpoint	Parâmetro	Body**
+  - GET	/Tarefa/{id}	id	N/A
+  - GET	/Tarefa/ObterTodos	N/A	N/A
+  - GET	/Tarefa/ObterPorTitulo	titulo	N/A
+  - GET	/Tarefa/ObterPorData	data	N/A
+  - GET	/Tarefa/ObterPorStatus	status	N/A
+  - POST	/Tarefa	N/A	Schema Tarefa
+  - PUT	/Tarefa/{id}	id	Schema Tarefa
+  - DELETE	/Tarefa/{id}	id	N/A
 
 📄 Modelo de Tarefa (JSON)
 Esse é o schema utilizado para cadastrar ou atualizar tarefas:
