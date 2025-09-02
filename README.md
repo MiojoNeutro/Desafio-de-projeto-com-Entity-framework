@@ -42,15 +42,15 @@ A solução foi organizada da seguinte forma:
 Para este projeto utilizamos o **SQL Server LocalDB** como exemplo, mas a string de conexão pode ser adaptada conforme necessário.
 
 Exemplo de configuração em `appsettings.json`:
-```
+```json
 "ConnectionStrings": {
   "ConexaoPadrao": "Server=(localdb)\\MSSQLLocalDB;Database=OrganizadorDB;Trusted_Connection=True;TrustServerCertificate=True;"
 }
 ````
 
 💡 Dica: Se quiser usar MySQL, basta trocar o provider no Program.cs e instalar o pacote adequado (ex.: Pomelo.EntityFrameworkCore.MySql).
-
-🔗 Endpoints Disponíveis
+---
+## 🔗 Endpoints Disponíveis
 A API expõe os seguintes endpoints (disponíveis via Swagger):
 
 - **Verbo	Endpoint	Parâmetro	Body**
@@ -62,10 +62,11 @@ A API expõe os seguintes endpoints (disponíveis via Swagger):
   - POST	/Tarefa	N/A	Schema Tarefa
   - PUT	/Tarefa/{id}	id	Schema Tarefa
   - DELETE	/Tarefa/{id}	id	N/A
-
-📄 Modelo de Tarefa (JSON)
+---
+## 📄 Modelo de Tarefa (JSON)
 Esse é o schema utilizado para cadastrar ou atualizar tarefas:
 
+````json
 {
   "id": 0,
   "titulo": "Estudar C#",
@@ -73,7 +74,9 @@ Esse é o schema utilizado para cadastrar ou atualizar tarefas:
   "data": "2025-09-02T14:00:00",
   "status": "Pendente"
 }
-▶️ Como Executar o Projeto
+````
+---
+## ▶️ Como Executar o Projeto
 Clone este repositório
 
 git clone https://github.com/MiojoNeutro/Desafio-de-projeto-com-Entity-framework.git
@@ -92,8 +95,8 @@ Rode a aplicação
 dotnet run
 Acesse o Swagger para testar a API
 👉 https://localhost:5001/swagger
-
-📚 O que foi praticado
+---
+## 📚 O que foi praticado
 Estruturação de projeto Web API no .NET
 
 Uso do Entity Framework Core como ORM
@@ -105,8 +108,8 @@ Criação de migrations e atualização de banco
 Implementação de CRUD completo
 
 Testes via Swagger
-
-🏆 Conclusão
+---
+## 🏆 Conclusão
 Este desafio foi uma excelente oportunidade para praticar:
 
 Persistência de dados com Entity Framework
